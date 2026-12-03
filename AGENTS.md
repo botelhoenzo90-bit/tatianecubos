@@ -20,3 +20,5 @@
 - Import existing procedure illustrations through the shared procedure-images module so both conveyors use project-managed media rather than unrelated remote stock images.
 - Associate podology illustrations by service name in the shared image module, not carousel index, so rearranging cards cannot mismatch their photos.
 - Keep exclusive-product media and brand-process facts in the shared product-line module, rendered by its focused section component, so product presentation and pending-registration status stay consistent.
+
+- While publication is blocked, render contact CTAs disabled without handlers or external hrefs, and keep map embeds inert; internal section navigation remains available.

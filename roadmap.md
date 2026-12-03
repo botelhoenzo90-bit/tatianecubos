@@ -22,3 +22,4 @@
 - [x] Ajustar identificação dos perfis fictícios sem apresentá-los como pacientes reais.
 - [x] Atualizar endereço e Google Maps para Praça João Pessoa, nº 151 - Centro, Rio Tinto - PB, CEP: 58297-000.
 - [ ] Confirmar carregamento do mapa no site publicado — Google bloqueia a origem localhost usada na verificação.
+- [x] Colocar aviso vermelho fixo no centro da tela, remover telefones e bloquear contatos e mapas, mantendo links internos.

@@ -2,7 +2,7 @@ import { ArrowRight, BadgeCheck, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { brandProcess, exclusiveProducts, productResults } from "@/lib/product-line";
 
-export function ProductLine({ onContact }: { onContact: (message: string) => void }) {
+export function ProductLine() {
   return <>
     <div className="tc-exclusive-products">
       {exclusiveProducts.map(product => <article className="tc-exclusive-product" key={product.name}>
@@ -12,7 +12,7 @@ export function ProductLine({ onContact }: { onContact: (message: string) => voi
           <strong>{product.heading}</strong>
           <p>{product.description}</p>
           <ul>{product.benefits.map(benefit => <li key={benefit}><Check size={17} aria-hidden="true" />{benefit}</li>)}</ul>
-          <Button variant="siteGold" size="site" onClick={() => onContact(`Olá, Tati! Gostaria de saber mais sobre ${product.name} e a orientação de uso.`)}>Consultar produto <ArrowRight size={17} /></Button>
+          <Button variant="siteGold" size="site" disabled>Consultar produto <ArrowRight size={17} /></Button>
         </div>
       </article>)}
     </div>

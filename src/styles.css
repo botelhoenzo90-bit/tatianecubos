@@ -2,6 +2,9 @@
 @import "tw-animate-css";
 
 :root {
+ --publication-notice-background: #b3261e;
+ --publication-notice-foreground: #ffffff;
+ --publication-notice-shadow: 0 8px 28px color-mix(in srgb, #000000 18%, transparent);
  --background: #f5f0e4; --foreground: #263a30;
  --primary: #244d3e; --primary-foreground: #fffdf6;
  --secondary: #e8e7d8; --secondary-foreground: var(--foreground);
@@ -1320,3 +1323,40 @@ footer .footer-bottom{border-color:#476b56!important}
     width: 100%;
   }
 }
+
+/* Aviso fixo de publicação: não bloqueia a rolagem da página. */
+.tc-publication-notice {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2147483647;
+  width: min(440px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  padding: 28px 24px;
+  border-radius: 12px;
+  background: var(--publication-notice-background);
+  color: var(--publication-notice-foreground);
+  box-shadow: var(--publication-notice-shadow);
+  text-align: center;
+  pointer-events: none;
+  animation: none;
+  transition: none;
+}
+.tc-site .tc-publication-notice h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-body);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--publication-notice-foreground);
+}
+.tc-site .tc-publication-notice p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--publication-notice-foreground);
+}
+.tc-site [aria-disabled="true"] { cursor: default; pointer-events: none; }
+.tc-locked-map { pointer-events: none; }
